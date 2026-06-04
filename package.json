@@ -1,0 +1,26 @@
+{
+  "name": "pi-toolcall-normalizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pi extension that normalizes raw streamed tool calls from local OpenAI-compatible models.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "pnpm build && pnpm test"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "0.78.0",
+    "@earendil-works/pi-coding-agent": "0.78.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}
